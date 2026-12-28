@@ -3,8 +3,8 @@ name: Construir APK Mi Recetario
 
 on:
   workflow_dispatch:
-  push:
-    branches: [principal]
+  push:Configurar compilación Android.
+    branches: [main]
 
 jobs:
   build:
