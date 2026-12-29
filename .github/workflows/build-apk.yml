@@ -20,7 +20,10 @@ jobs:
           java-version: '17'
 
       - name: Configurar Android
+        uses:       - name: Configurar Android
         uses: android-actions/setup-android@v3
+        with:
+          packages: ''
 
       - name: Instalar SDK
         run: sdkmanager 'platform-tools' 'platforms;android-35' 'build-tools;35.0.0'
