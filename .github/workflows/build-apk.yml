@@ -20,8 +20,8 @@ jobs:
           java-version: '17'
 
       - name: Configurar Android
-        uses:       - name: Configurar Android
-        uses: android-actions/setup-android@v3
+        uses:
+       android-actions/setup-android@v3
         with:
           packages: ''
 
